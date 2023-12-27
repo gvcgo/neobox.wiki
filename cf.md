@@ -1,4 +1,4 @@
-**This command if for cloudflare related topics.**
+**This command is for cloudflare related topics.**
 
 
 ```bash
@@ -66,4 +66,6 @@ Similarly, if you want to learn something about wireguard/warp+, then you should
 - **wguard**: 1. Add cloudflare wireguard to NeoBox; 2. Upgrade wireguard to warp+.
 - **ip**: Test cloudflare IPs to get usable ones. The tested IPs can be used for either edge-tunnel or wireguard/warp+.
 
+**Note**:
 
+You can remove an edge-tunnel proxy from NeoBox by using the command **"manual remove <index-of-the-proxy>"**.
