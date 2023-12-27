@@ -60,7 +60,7 @@ However, the **Edge-tunnel Project** I'm recommanding here, is [**cf_edtunnel**]
 
 Similarly, if you want to learn something about wireguard/warp+, then you should search them at [YouTube](https://www.youtube.com/results?search_query=cloudflare+warp%2B).
 
-- wguard
-- ip
+- **wguard**: 1. Add cloudflare wireguard to NeoBox; 2. Upgrade wireguard to warp+.
+- **ip**: Test cloudflare IPs to get usable ones. The tested IPs can be used for either edge-tunnel or wireguard/warp+.
 
 
