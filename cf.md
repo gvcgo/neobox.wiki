@@ -58,7 +58,7 @@ However, the **Edge-tunnel Project** I'm recommanding here, is [**cf_edtunnel**]
 Similarly, if you want to learn something about wireguard/warp+, then you should search them at [YouTube](https://www.youtube.com/results?search_query=cloudflare+warp%2B).
 
 - **add**: Add **edge-tunnel** URI to Neobox. If you have successfully deployed **cf_edtunnel**, then you should know where to get the URI.
-- raw
+- **raw**: Manully download the **subscribe content** of an edge-tunnel, like **"https://edtunnel.pages.dev/sub/uuid"**.
 - dl
 - ping
 
