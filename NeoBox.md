@@ -1,5 +1,5 @@
 ### What's NeoBox?
-[**NeoBox**](https://github.com/moqsien/neobox) is a cmdline tool for **Free VPNs**.
+[**NeoBox**](https://github.com/moqsien/neobox) is a cmdline tool for **Free VPNs Solutions**.
 
 It has a very powerful interactive shell as client/TUI.
 
