@@ -18,3 +18,9 @@ The commands provided by interactive shell are very intuitive.
 - With global/system proxy supported.
 - Switch between [**sing-box**](https://github.com/SagerNet/sing-box) and [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**).
 - And more.
+
+### Explain to commands.
+- [cf](https://github.com/moqsien/neobox/wiki/cf): cloudflare related.
+- [ls](https://github.com/moqsien/neobox/wiki/ls): list the status of NeoBox.
+
+
