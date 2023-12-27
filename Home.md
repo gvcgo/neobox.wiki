@@ -1,5 +1,5 @@
 ### What's NeoBox?
-**NeoBox** is a cmdline tool for **Free VPNs**.
+[**NeoBox**](https://github.com/moqsien/neobox) is a cmdline tool for **Free VPNs**.
 
 It has a very powerful interactive shell as client/TUI.
 
@@ -14,5 +14,5 @@ The commands provided by interactive shell are very intuitive.
 - With QRCode supported.
 - With protocols including vmess/vless/shadowsocks/trojan/wireguard supported.
 - With global/system proxy supported.
-- Choose between [sing-box](https://github.com/SagerNet/sing-box) and [xray-core](https://github.com/XTLS/Xray-core) (by default).
+- Switch between [**sing-box**](https://github.com/SagerNet/sing-box) and [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**).
 - And more.
