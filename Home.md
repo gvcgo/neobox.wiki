@@ -1,4 +1,6 @@
-Welcome to the neobox wiki!
+**Welcome to the neobox wiki!**
+
+***
 
 ### What's NeoBox?
 [**NeoBox**](https://github.com/moqsien/neobox) is a cmdline tool for **Free VPNs Solutions**.
