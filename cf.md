@@ -1,5 +1,3 @@
-# Cloudflare
-
 ```bash
 moqsien in [data/projects/go/src/neobox/example]
 >>> -h                                                                                                                    22:03:23
@@ -55,12 +53,12 @@ If you have no idea what **edge-tunnel** is, maybe you should go and watch this 
 
 However, the **Edge-tunnel Project** I'm recommanding here, is [**cf_edtunnel**](https://github.com/moqsien/cf_edtunnel). You can use this one for either cloudflare works or pages.
 
-Similarly, if you want to learn something about wireguard/warp+, then you should search them at [YouTube](https://www.youtube.com/results?search_query=cloudflare+warp%2B).
-
 - **add**: Add **edge-tunnel** URI to Neobox. If you have successfully deployed **cf_edtunnel**, then you should know where to get the URI.
 - **raw**: Manually download the **subscribe content** of an edge-tunnel, like **"https://edtunnel.pages.dev/sub/uuid"**.
 - **dl**: Manually download list of selected domains for edge-tunnel.
 - **ping**: Test the downloaded domains.
+
+Similarly, if you want to learn something about wireguard/warp+, then you should search them at [YouTube](https://www.youtube.com/results?search_query=cloudflare+warp%2B).
 
 - wguard
 - ip
