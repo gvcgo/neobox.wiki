@@ -38,7 +38,7 @@ gshell commands:
   help        Help about any command
   ls          Show list of proxies and neobox running status.
   manual      Manually added proxies.
-  restart     Restart the running neobox client with a chosen proxy.
+  restart     Restart the running neobox server with a chosen proxy.
   setup       Setup for neobox.
   start       Start a neobox client.
   stop        Stop neobox client.
