@@ -52,7 +52,7 @@ Flags:
 Use " cf [command] --help" for more information about a command.
 ```
 
-If you have no idea what **edge-tunnel** is, maybe you should go and watch this [video](https://www.youtube.com/watch?v=9V9CQxmfwoA&t=125s) at YouTube. Or you can also search [**"cloudflare vless"**](https://www.youtube.com/results?search_query=cloudflare+vless) at YouTube, then you should know how to do it immediately.
+If you have no idea what **edge-tunnel** is, maybe you should go and watch this [video](https://www.youtube.com/watch?v=9V9CQxmfwoA&t=125s) at YouTube. Or you can also search for [**"cloudflare vless"**](https://www.youtube.com/results?search_query=cloudflare+vless) on YouTube, then you should know how to do it immediately.
 
 However, the **Edge-tunnel Project** I'm recommanding here, is [**cf_edtunnel**](https://github.com/moqsien/cf_edtunnel). You can use this one for either cloudflare works or pages.
 
@@ -61,7 +61,7 @@ However, the **Edge-tunnel Project** I'm recommanding here, is [**cf_edtunnel**]
 - **dl**: Manually download list of selected domains for edge-tunnel.
 - **ping**: Test the downloaded domains.
 
-Similarly, if you want to learn something about wireguard/warp+, then you should search them at [YouTube](https://www.youtube.com/results?search_query=cloudflare+warp%2B).
+Similarly, if you want to learn something about wireguard/warp+, then you should search for them on [YouTube](https://www.youtube.com/results?search_query=cloudflare+warp%2B).
 
 - **wguard**: 1. Add cloudflare wireguard to NeoBox; 2. Upgrade wireguard to warp+.
 - **ip**: Test cloudflare IPs to get usable ones. The tested IPs can be used for either edge-tunnel or wireguard/warp+.
