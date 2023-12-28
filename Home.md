@@ -53,6 +53,6 @@ Use " [command] --help" for more information about a command.
 ```
 
 - [cf](https://github.com/moqsien/neobox/wiki/cf): cloudflare related VPNs/Proxies.
-- [ls](https://github.com/moqsien/neobox/wiki/ls): Show VPN/Proxy list, the status of NeoBox, etc.
-- [manual](https://github.com/moqsien/neobox/wiki/manual): add your own VPNs except for edge-tunnels.
-- [restart](https://github.com/moqsien/neobox/wiki/restart): restart NeoBox Server.
+- [ls](https://github.com/moqsien/neobox/wiki/ls): shows VPN/Proxy list, the status of NeoBox, etc.
+- [manual](https://github.com/moqsien/neobox/wiki/manual): adds your own VPNs except for edge-tunnels.
+- [restart](https://github.com/moqsien/neobox/wiki/restart): restarts NeoBox Server.
