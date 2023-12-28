@@ -28,6 +28,10 @@ Use " tools [command] --help" for more information about a command.
 
 - **geo**: Downloads/Updates the geoip/geosite files for xray-core/sing-box.
 
+[geo-files for sing-box](https://github.com/lyc8503/sing-box-rules)
+
+[geo-files for xray-core](https://github.com/Loyalsoldier/v2ray-rules-dat)
+
 - **parse**: Parses the URI of a VPN/Proxy into an outbound string for xray-core/sing-box.
 
 ```bash
