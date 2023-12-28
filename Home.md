@@ -69,7 +69,7 @@ Use " [command] --help" for more information about a command.
 
 ### 4. Usage.
 
-NeoBox is designed to be used in command line and mainly targeted at those who has some experiences in programming or linux, although it works on Windows too.
+NeoBox is designed to be used in command line and mainly targeted at those who have some experiences in programming or linux, although it works on Windows too.
 
 If you are a gopher, you can go and see the [example](https://github.com/moqsien/neobox/tree/main/example). But do not use the example directly if you prefer to put the NeoBox-related files in a more professional place.
 
