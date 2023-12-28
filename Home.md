@@ -18,7 +18,7 @@ The commands provided by interactive shell are very intuitive.
 - With QRCode supported.
 - With protocols including vmess/vless/shadowsocks/trojan/wireguard supported.
 - With global/system proxy supported.
-- Switch between [**sing-box**](https://github.com/SagerNet/sing-box) and [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**).
+- Switch between [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**) and [**sing-box**](https://github.com/SagerNet/sing-box).
 - And more.
 
 ### 3. Explains to commands.
@@ -55,4 +55,4 @@ Use " [command] --help" for more information about a command.
 - [cf](https://github.com/moqsien/neobox/wiki/cf): cloudflare related VPNs/Proxies.
 - [ls](https://github.com/moqsien/neobox/wiki/ls): Show VPN/Proxy list, the status of NeoBox, etc.
 - [manual](https://github.com/moqsien/neobox/wiki/manual): add your own VPNs except for edge-tunnels.
-
+- [restart](https://github.com/moqsien/neobox/wiki/restart): restart NeoBox Server.
