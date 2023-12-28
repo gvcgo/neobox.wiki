@@ -58,5 +58,5 @@ Use " [command] --help" for more information about a command.
 - [restart](https://github.com/moqsien/neobox/wiki/restart): restarts NeoBox Server.
 - [setup](https://github.com/moqsien/neobox/wiki/setup): does some setups for NeoBox.
 - [start](https://github.com/moqsien/neobox/wiki/start): starts NeoBox Server, this is already covered by **"restart"**.
-
+- [stop](https://github.com/moqsien/neobox/wiki/stop): stops everything that NeoBox runs.
 
