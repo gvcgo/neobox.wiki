@@ -39,4 +39,5 @@ Similarly, if you want to learn something about wireguard/warp+, then you should
 
 **Note**:
 
-You can remove an edge-tunnel proxy from NeoBox by using the command **manual remove xxx**.
+You can remove an edge-tunnel proxy from NeoBox by using the command **manual remove xxx**. See [manual](https://github.com/moqsien/neobox/wiki/manual).
+
