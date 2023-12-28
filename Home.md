@@ -7,7 +7,7 @@
 
 It has a very powerful interactive shell as UI.
 
-The commands provided by interactive shell are very intuitive.
+The commands provided by the interactive shell are very intuitive.
 
 ### 2. Main features.
 
