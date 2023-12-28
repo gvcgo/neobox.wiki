@@ -1,4 +1,4 @@
-**Welcome to the neobox wiki!**
+## Welcome to the neobox wiki!
 
 ***
 
