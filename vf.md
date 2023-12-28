@@ -2,7 +2,7 @@
 
 So, what is a verifier?
 
-Actually, verifier is sepcially designed for Free VPNs/Proxies. It will use a free VPN/Proxy to send request to google.com, and then decide whether it is usable.
+Actually, verifier is sepcially designed for Free VPNs/Proxies. It will use a free VPN/Proxy to send request to google.com, and then decide whether the VPN/Proxy is usable.
 
 To achieve faster completion, verifier uses many goroutines. So, it is you decision to enable or disable it.
 
