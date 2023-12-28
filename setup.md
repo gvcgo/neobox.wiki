@@ -1,0 +1,21 @@
+
+```bash
+moqsien in [data/projects/go/src/neobox/example]
+>>> setup -h                                                            10:26:40
+Setup for neobox.
+
+Usage:
+   setup [flags]
+   setup [command]
+
+Available Commands:
+  global      Toggle Global Proxy status.
+  key         Setup rawlist decrytion key.
+  pingLinux   Set ping-without-root for Linux.
+
+Flags:
+  -h, --help   help for setup
+
+Use " setup [command] --help" for more information about a command.
+
+```
