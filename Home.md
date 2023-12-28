@@ -62,4 +62,34 @@ Use " [command] --help" for more information about a command.
 - [tools](https://github.com/moqsien/neobox/wiki/tools): provides some useful tools.
 - [vf](https://github.com/moqsien/neobox/wiki/vf): verifier for Free VPNs.
 
+### 4. Usage.
 
+NeoBox is designed to be used in command line and mainly targeted at those who has some experiences in programming or linux, although it works on Windows too.
+
+If you are a gopher, you can go and see the [example](https://github.com/moqsien/neobox/tree/main/example). But do not use the example directly if you prefer to put the NeoBox-related files in a more professional place.
+
+In case that you are not so farmiliar with go, you can just download [GVC](https://github.com/moqsien/gvc) binaries from its [releases page](https://github.com/moqsien/gvc/releases). GVC has fully adopted NeoBox as one of its features. I promise GVC is so awesome, and you are going to love it if you are a real programmer.
+
+### 5. License.
+
+MIT License
+
+Copyright (c) 2023 moqsien
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
