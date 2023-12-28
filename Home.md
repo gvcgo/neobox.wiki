@@ -52,7 +52,7 @@ Use " [command] --help" for more information about a command.
 
 ```
 
-- [cf](https://github.com/moqsien/neobox/wiki/cf): cloudflare related.
-- [ls](https://github.com/moqsien/neobox/wiki/ls): list the status of NeoBox.
-
+- [cf](https://github.com/moqsien/neobox/wiki/cf): cloudflare related VPNs/Proxies.
+- [ls](https://github.com/moqsien/neobox/wiki/ls): Show VPN/Proxy list, the status of NeoBox, etc.
+- [manual](https://github.com/moqsien/neobox/wiki/manual): add your own VPNs except for edge-tunnels.
 
