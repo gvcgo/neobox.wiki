@@ -27,3 +27,24 @@ Flags:
 Use " vf [command] --help" for more information about a command.
 
 ```
+
+- **cron**: Sets an time interval(**in hour**) for triggering off the verfier. 
+
+```bash
+moqsien in [data/projects/go/src/neobox/example]
+>>> vf cron -h                                                          11:26:24
+Example: vf cron <hours:Int>.
+
+Usage:
+   vf cron [flags]
+
+Flags:
+  -h, --help   help for cron
+
+```
+
+- **ping**: To see whether the verifier is running.
+
+- **start**: Manually starts the verifier.
+
+- **toggle**: Toggles the status of the verifier. If the status if "enabled", then the verifier will be triggered off according to the time interval set by **"cron"**.
