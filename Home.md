@@ -60,4 +60,6 @@ Use " [command] --help" for more information about a command.
 - [start](https://github.com/moqsien/neobox/wiki/start): starts NeoBox Server, this is already covered by **"restart"**.
 - [stop](https://github.com/moqsien/neobox/wiki/stop): stops everything that NeoBox runs.
 - [tools](https://github.com/moqsien/neobox/wiki/tools): provides some useful tools.
+- [vf](https://github.com/moqsien/neobox/wiki/vf): verifier for Free VPNs.
+
 
