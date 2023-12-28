@@ -32,6 +32,6 @@ Use " tools [command] --help" for more information about a command.
 
 - **qcode**: Generates the QRCode for a specified VPN/Proxy. Then you can scan the QRCode to your android/iOS devices.
 
--- **raw**: Manually downloads/updates the Free VPN List.
+- **raw**: Manually downloads/updates the Free VPN List.
 
---**uuid**: Generates uuids for edge-tunnel or other VPNs you are going to deploy.
+-**uuid**: Generates uuids for edge-tunnel or other VPNs you are going to deploy.
