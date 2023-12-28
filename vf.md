@@ -1,0 +1,29 @@
+**This command provides subcommand for the management of NeoBox's verifier.**
+
+So, what is a verifier?
+
+Actually, verifier is sepcially designed for Free VPNs/Proxies. It will use a free VPN/Proxy to send request to google.com, and decide whether it is usable.
+
+To achieve faster completion, verifier uses many goroutines. So, it is you decision to enable or disable it.
+
+```bash
+moqsien in [data/projects/go/src/neobox/example]
+>>> vf -h                                                               11:06:37
+Verifier related CLIs.
+
+Usage:
+   vf [flags]
+   vf [command]
+
+Available Commands:
+  cron        Set cron time for verifier.
+  ping        Get status of the verifier.
+  start       Start the verifier manually.
+  toggle      Toggle verfier status.
+
+Flags:
+  -h, --help   help for vf
+
+Use " vf [command] --help" for more information about a command.
+
+```
