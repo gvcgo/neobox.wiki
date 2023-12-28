@@ -24,7 +24,7 @@ The commands provided by the interactive shell are very intuitive.
 - Auto restart on system booting.
 - And more.
 
-**Note**:If you are looking forward to **Free VPNs**, you should know how to set a decryption key and how to enable the verifer. To learn these, please read [setup](https://github.com/moqsien/neobox/wiki/setup) and [vf](https://github.com/moqsien/neobox/wiki/vf). Additionally, the decrytion key is ** gveOYpArReKRlItJ** currently.
+**Note**:If you are looking forward to **Free VPNs**, you should know how to set a decryption key and how to enable the verifer. To learn these, please read [setup](https://github.com/moqsien/neobox/wiki/setup) and [vf](https://github.com/moqsien/neobox/wiki/vf). Additionally, the decrytion key is **gveOYpArReKRlItJ** currently.
 
 ### 3. Explains to commands.
 An overview of available commands.
