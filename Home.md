@@ -5,7 +5,7 @@
 ### 1. What's NeoBox?
 [**NeoBox**](https://github.com/moqsien/neobox) is a cmdline tool for **Free VPNs Solutions**.
 
-It has a very powerful interactive shell as client/TUI.
+It has a very powerful interactive shell as UI.
 
 The commands provided by interactive shell are very intuitive.
 
