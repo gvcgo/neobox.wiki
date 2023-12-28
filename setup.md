@@ -29,9 +29,8 @@ Use " setup [command] --help" for more information about a command.
 1. MacOS(untested)
 2. Windows
 3. Linux with Gnome(untested)
-
-Note: You can also set system wide proxy manually according to you situation. The command [ls](https://github.com/moqsien/neobox/wiki/ls) will show you the Inbound URI for xray-core/sing-box.
 ```
+Note: You can also set system wide proxy manually according to you situation. The command [ls](https://github.com/moqsien/neobox/wiki/ls) will show you the Inbound URI for xray-core/sing-box.
 
 - **key**: Set the key needed when decrypting the Selected Free VPNs. **This is a must, if you are planning to use the Free VPNs provided by NeoBox**.
 
