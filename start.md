@@ -14,4 +14,4 @@ Flags:
 
 ```
 
-**Note**: Since the command [restart](https://github.com/moqsien/neobox/wiki/restart) already covered the job that **"start"** does, you should always use  [restart](https://github.com/moqsien/neobox/wiki/restart) for convenience.
+**Note**: Since the command [restart](https://github.com/moqsien/neobox/wiki/restart) has already covered the job that **"start"** does, you should always use  [restart](https://github.com/moqsien/neobox/wiki/restart) for convenience.
