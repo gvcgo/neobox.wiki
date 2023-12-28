@@ -2,14 +2,14 @@
 
 ***
 
-### What's NeoBox?
+### 1. What's NeoBox?
 [**NeoBox**](https://github.com/moqsien/neobox) is a cmdline tool for **Free VPNs Solutions**.
 
 It has a very powerful interactive shell as client/TUI.
 
 The commands provided by interactive shell are very intuitive.
 
-### Main features.
+### 2. Main features.
 
 - Provide free VPNs collected from Internet.
 - Filter and test free VPNs.
@@ -21,7 +21,7 @@ The commands provided by interactive shell are very intuitive.
 - Switch between [**sing-box**](https://github.com/SagerNet/sing-box) and [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**).
 - And more.
 
-### Explains to commands.
+### 3. Explains to commands.
 An overview of available commands.
 
 ```bash
