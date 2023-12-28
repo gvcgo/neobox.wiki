@@ -57,4 +57,6 @@ Use " [command] --help" for more information about a command.
 - [manual](https://github.com/moqsien/neobox/wiki/manual): adds your own VPNs except for edge-tunnels.
 - [restart](https://github.com/moqsien/neobox/wiki/restart): restarts NeoBox Server.
 - [setup](https://github.com/moqsien/neobox/wiki/setup): does some setups for NeoBox.
+- [start](https://github.com/moqsien/neobox/wiki/start): starts NeoBox Server, this is already covered by **"restart"**.
+
 
