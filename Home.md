@@ -19,6 +19,7 @@ The commands provided by the interactive shell are very intuitive.
 - With protocols including vmess/vless/shadowsocks/trojan/wireguard supported.
 - With global/system proxy supported.
 - Switch between [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**) and [**sing-box**](https://github.com/SagerNet/sing-box).
+- Command and flags auto-completions.
 - And more.
 
 ### 3. Explains to commands.
