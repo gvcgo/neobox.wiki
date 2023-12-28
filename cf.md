@@ -1,33 +1,4 @@
-**This command is for cloudflare related topics.**
-
-
-```bash
-moqsien in [data/projects/go/src/neobox/example]
->>> -h                                                                                                                    22:03:23
-This is an interactive shell powered by gshell.
-
-Usage:
-   [command]
-
-gshell commands:
-  cf          Cloudflare related CLIs. # <- Cloudflare command
-  exit        Exit gshell.
-  help        Help about any command
-  ls          Show list of proxies and neobox running status.
-  manual      Manually added proxies.
-  restart     Restart the running neobox client with a chosen proxy.
-  setup       Setup for neobox.
-  start       Start a neobox client.
-  stop        Stop neobox client.
-  tools       Tools for neobox.
-  vf          Verifier related CLIs.
-
-Flags:
-  -h, --help   help for this command
-
-Use " [command] --help" for more information about a command.
-```
-This command provides some cloudflare-related subcommands.
+**This command provides some cloudflare-related subcommands.**
 
 ```bash
 moqsien in [data/projects/go/src/neobox/example]
