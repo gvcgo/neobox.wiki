@@ -37,3 +37,5 @@ The command <ls> will show you the Inbound URI for xray-core/sing-box.
 - **key**: Set the key needed when decrypting the Selected Free VPNs. **This is a must, if you are planning to use the Free VPNs provided by NeoBox**.
 
 - **pingLinux**: Allow NeoBox to ping without the root privilege on Linux. This is only for Linux.
+
+See [ls](https://github.com/moqsien/neobox/wiki/ls).
