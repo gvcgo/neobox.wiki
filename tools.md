@@ -63,4 +63,17 @@ Flags:
 
 - **raw**: Manually downloads/updates the Free VPN List.
 
--**uuid**: Generates uuids for edge-tunnel or other VPNs you are going to deploy.
+- **uuid**: Generates uuids for edge-tunnel or other VPNs you are going to deploy.
+
+```bash
+moqsien in [data/projects/go/src/neobox/example]
+>>> tools uuid -h                                                       11:04:27
+Example: uuid <how-many-uuids-to-generate:Int>.
+
+Usage:
+   tools uuid [flags]
+
+Flags:
+  -h, --help   help for uuid
+
+```
