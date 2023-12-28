@@ -36,9 +36,9 @@ gshell commands:
   cf          Cloudflare related CLIs.
   exit        Exit gshell.
   help        Help about any command
-  ls          Show list of proxies and neobox running status.
-  manual      Manually added proxies.
-  restart     Restart the running neobox server with a chosen proxy.
+  ls          Show list of proxies/vpns and neobox running status.
+  manual      Manually added proxies/vpns.
+  restart     Restart the running neobox server with a chosen proxy/vpn.
   setup       Setup for neobox.
   start       Start a neobox client.
   stop        Stop neobox client.
