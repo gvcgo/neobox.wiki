@@ -2,8 +2,9 @@
 
 ```bash
 moqsien in [data/projects/go/src/neobox/example]
->>> stop -v                                                             10:45:34
-Error: unknown shorthand flag: 'v' in -v
+>>> stop -h                                                             10:53:25
+Stop neobox client.
+
 Usage:
    stop [flags]
 
