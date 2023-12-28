@@ -1,3 +1,4 @@
+**This command provides subcommand as some useful tools.**
 
 ```bash
 moqsien in [data/projects/go/src/neobox/example]
@@ -22,3 +23,15 @@ Flags:
 Use " tools [command] --help" for more information about a command.
 
 ```
+
+- **gc**: Manually triggers off the GC for golang.
+
+- **geo**: Downloads/Updates the geoip/geosite files for xray-core/sing-box.
+
+- **parse**: Parses the URI of a VPN/Proxy into an outbound string for xray-core/sing-box.
+
+- **qcode**: Generates the QRCode for a specified VPN/Proxy. Then you can scan the QRCode to your android/iOS devices.
+
+-- **raw**: Manually downloads/updates the Free VPN List.
+
+--**uuid**: Generates uuids for edge-tunnel or other VPNs you are going to deploy.
