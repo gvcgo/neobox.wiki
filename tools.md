@@ -30,7 +30,36 @@ Use " tools [command] --help" for more information about a command.
 
 - **parse**: Parses the URI of a VPN/Proxy into an outbound string for xray-core/sing-box.
 
+```bash
+moqsien in [data/projects/go/src/neobox/example]
+>>> tools parse -h                                                      11:02:31
+Parse rawURI as xray-core/sing-box outbound string.
+
+Usage:
+   tools parse [flags]
+
+Flags:
+  -d, --domain    Use tested domains (Only for edgetunnel).
+  -h, --help      help for parse
+  -s, --singbox   Parse sing-box outbound string.
+
+```
+
 - **qcode**: Generates the QRCode for a specified VPN/Proxy. Then you can scan the QRCode to your android/iOS devices.
+
+```bash
+moqsien in [data/projects/go/src/neobox/example]
+>>> tools qcode -h                                                      11:03:38
+Example: qcode <proxy_index>.
+
+Usage:
+   tools qcode [flags]
+
+Flags:
+  -d, --domain   Use tested domains[Only for edgetunnels].
+  -h, --help     help for qcode
+
+```
 
 - **raw**: Manually downloads/updates the Free VPN List.
 
