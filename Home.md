@@ -67,7 +67,7 @@ Use " [command] --help" for more information about a command.
 - [tools](https://github.com/moqsien/neobox/wiki/tools): provides some useful tools.
 - [vf](https://github.com/moqsien/neobox/wiki/vf): verifier for Free VPNs.
 
-### 4. Usage.
+### 4. Installation and usage.
 
 NeoBox is designed to be used in command line and mainly targeted at those who have some experiences in programming or linux, although it works on Windows too.
 
