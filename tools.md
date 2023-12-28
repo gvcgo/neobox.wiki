@@ -1,8 +1,9 @@
 
 ```bash
 moqsien in [data/projects/go/src/neobox/example]
->>> tools -v                                                            10:48:38
-Error: unknown shorthand flag: 'v' in -v
+>>> tools -h                                                            10:52:52
+Tools for neobox.
+
 Usage:
    tools [flags]
    tools [command]
