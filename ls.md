@@ -31,5 +31,5 @@ Press "↑" or "k" to move up, "↓" or "j" to move down, "q" to quit. And "g" t
 As you see, it is very intuitive.
 
 **Note**:
-The indexes in the table of VPNs are the ones you are going to use when restarting a NeoBox Server.
+The indexes in the table of VPNs are the ones you are going to use when restarting a NeoBox Server. See command [restart](https://github.com/moqsien/neobox/wiki/restart).
 
