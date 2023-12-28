@@ -1,3 +1,4 @@
+**This command will do some setups for NeoBox.**
 
 ```bash
 moqsien in [data/projects/go/src/neobox/example]
@@ -19,3 +20,9 @@ Flags:
 Use " setup [command] --help" for more information about a command.
 
 ```
+
+- **global**: Enables/Disables system/global proxy on your system by using NeoBox as the default one.
+
+- **key**: Set the key needed when decrypting the Selected Free VPNs. **This is a must, if you are planning to use the Free VPNs provided by NeoBox**.
+
+- **pingLinux**: Allow NeoBox to ping without the root privilege on Linux. This is only for Linux.
