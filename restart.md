@@ -20,3 +20,8 @@ Flags:
 For example, when you use command **"restart 0"**, NeoBox Server will be restarted with "vmess://jp.takeshi.wiki:80" as listed(See command [ls](https://github.com/moqsien/neobox/wiki/ls)). 
 
 NeoBox uses [xray-core](https://github.com/XTLS/Xray-core) as local client by default. If you prefer [sing-box](https://github.com/SagerNet/sing-box), then you need to add the **"-s"** flag.
+
+The **"-d"** flag is only for **edge-tunnels**. It will randomly pick up one of the tested domains for the edge-tunnel you have specified.
+
+Most of the time, you do not need to care about **"-c"** or **"-p"**. These two flags are mainly for debugging.
+
