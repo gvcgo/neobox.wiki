@@ -21,7 +21,37 @@ The commands provided by interactive shell are very intuitive.
 - Switch between [**sing-box**](https://github.com/SagerNet/sing-box) and [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**).
 - And more.
 
-### Explain to commands.
+### Explains to commands.
+An overview of available commands.
+
+```bash
+moqsien in [data/projects/go/src/neobox/example]
+>>> -h                                                                  09:28:08
+This is an interactive shell powered by gshell.
+
+Usage:
+   [command]
+
+gshell commands:
+  cf          Cloudflare related CLIs.
+  exit        Exit gshell.
+  help        Help about any command
+  ls          Show list of proxies and neobox running status.
+  manual      Manually added proxies.
+  restart     Restart the running neobox client with a chosen proxy.
+  setup       Setup for neobox.
+  start       Start a neobox client.
+  stop        Stop neobox client.
+  tools       Tools for neobox.
+  vf          Verifier related CLIs.
+
+Flags:
+  -h, --help   help for this command
+
+Use " [command] --help" for more information about a command.
+
+```
+
 - [cf](https://github.com/moqsien/neobox/wiki/cf): cloudflare related.
 - [ls](https://github.com/moqsien/neobox/wiki/ls): list the status of NeoBox.
 
