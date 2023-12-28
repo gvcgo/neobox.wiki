@@ -13,7 +13,7 @@ The commands provided by the interactive shell are very intuitive.
 
 - Provide free VPNs collected from Internet.
 - Filter and test free VPNs.
-- Add your own vpn manually.
+- Add your own VPNs manually.
 - With cloudflare edge-tunnel and Wireguard/Warp+ including IP/domain selections supported.
 - With QRCode supported.
 - With protocols including vmess/vless/shadowsocks/trojan/wireguard supported.
