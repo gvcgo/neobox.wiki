@@ -1,4 +1,4 @@
-**This command provides subcommand for the management of NeoBox's verifier.**
+**This command provides subcommands for the management of NeoBox's verifier.**
 
 So, what is a verifier?
 
