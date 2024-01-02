@@ -17,7 +17,7 @@ The commands provided by the interactive shell are very intuitive.
 - With cloudflare edge-tunnel and Wireguard/Warp+ including IP/domain selections supported.
 - With QRCode supported.
 - With protocols including vmess/vless/shadowsocks/trojan/wireguard supported.
-- With global/system proxy supported.
+- With global/system-wide proxy supported.
 - Switches between [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**) and [**sing-box**](https://github.com/SagerNet/sing-box).
 - Command and flags auto-completions.
 - Command history recording.
