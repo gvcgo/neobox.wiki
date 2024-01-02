@@ -11,17 +11,17 @@ The commands provided by the interactive shell are very intuitive.
 
 ### 2. Main features.
 
-- Provide free VPNs collected from Internet.
-- Filter and test free VPNs.
-- Add your own VPNs manually.
+- Provides free VPNs collected from Internet.
+- Filters and test free VPNs.
+- Adds your own VPNs manually.
 - With cloudflare edge-tunnel and Wireguard/Warp+ including IP/domain selections supported.
 - With QRCode supported.
 - With protocols including vmess/vless/shadowsocks/trojan/wireguard supported.
 - With global/system proxy supported.
-- Switch between [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**) and [**sing-box**](https://github.com/SagerNet/sing-box).
+- Switches between [**xray-core**](https://github.com/XTLS/Xray-core) (**by default**) and [**sing-box**](https://github.com/SagerNet/sing-box).
 - Command and flags auto-completions.
 - Command history recording.
-- Auto restart on system booting.
+- Auto restarts on system booting.
 - And more.
 
 **Note**:If you are looking forward to **Free VPNs**, you should know how to set a decryption key and how to enable the verifier. To learn these, please read [setup](https://github.com/moqsien/neobox/wiki/setup) and [vf](https://github.com/moqsien/neobox/wiki/vf). Additionally, the decrytion key is **gveOYpArReKRlItJ** currently.
