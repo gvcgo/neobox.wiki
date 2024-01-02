@@ -3,7 +3,7 @@
 **I know that it may take you some time and patience to go through this document. But trust me, you will never regret to do so.**
 
 ### 1. What's NeoBox?
-[**NeoBox**](https://github.com/moqsien/neobox) is a cmdline tool for **Free VPNs Solutions**.
+[**NeoBox**](https://github.com/moqsien/neobox) is a cmdline tool for **Free-VPN-Solutions**.
 
 It has a very powerful interactive shell as UI.
 
@@ -12,7 +12,7 @@ The commands provided by the interactive shell are very intuitive.
 ### 2. Main features.
 
 - Provides free VPNs collected from Internet.
-- Filters and test free VPNs.
+- Filters and tests free VPNs.
 - Adds your own VPNs manually.
 - With cloudflare edge-tunnel and Wireguard/Warp+ including IP/domain selections supported.
 - With QRCode supported.
