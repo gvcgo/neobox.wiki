@@ -71,9 +71,15 @@ Use " [command] --help" for more information about a command.
 
 NeoBox is designed to be used in command line and mainly targeted at those who have some experiences in programming or linux, although it works on Windows too.
 
-If you are a gopher, you can go and see the [example](https://github.com/moqsien/neobox/tree/main/example). But do not use the example directly if you prefer to put the NeoBox-related files in a more professional place.
+1. If you are a gopher, you can go and see the [example](https://github.com/moqsien/neobox/tree/main/example). But do not use the example directly if you prefer to put the NeoBox-related files in a more professional place.
 
-In case that you are not so farmiliar with go, you can just download [GVC](https://github.com/moqsien/gvc) binaries from its [releases page](https://github.com/moqsien/gvc/releases). GVC has fully adopted NeoBox as one of its features. I promise that GVC is so awesome, and you are going to love it if you are a real programmer.
+2. Use "**~/.neobox/**" as default workdir for NeoBox: 
+
+```bash
+go install github.com/moqsien/neobox/cmd/neobox@latest
+```
+
+3. In case that you are not so farmiliar with go, you can just download [GVC](https://github.com/moqsien/gvc) binaries from its [releases page](https://github.com/moqsien/gvc/releases). GVC has fully adopted NeoBox as one of its features. I promise that GVC is so awesome, and you are going to love it if you are a real programmer.
 
 ### 5. License.
 
