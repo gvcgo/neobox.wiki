@@ -76,7 +76,7 @@ NeoBox is designed to be used in command line and mainly targeted at those who h
 2. Use "**~/.neobox/**" as default workdir for NeoBox: 
 
 ```bash
-go install github.com/moqsien/neobox/cmd/neobox@latest
+go install -tags "with_wireguard with_utls with_gvisor with_grpc with_ech with_dhcp" github.com/moqsien/neobox/cmd/neobox@latest
 ```
 
 3. In case that you are not so farmiliar with go, you can just download [GVC](https://github.com/moqsien/gvc) binaries from its [releases page](https://github.com/moqsien/gvc/releases). GVC has fully adopted NeoBox as one of its features. I promise that GVC is so awesome, and you are going to love it if you are a real programmer.
