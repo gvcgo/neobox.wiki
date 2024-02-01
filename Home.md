@@ -1,5 +1,7 @@
 ## Welcome to the neobox wiki!
 
+[中文说明](https://github.com/moqsien/neobox/wiki/%E4%B8%AD%E6%96%87)
+
 **I know that it may take you some time and patience to go through this document. But trust me, you will never regret to do so.**
 
 ### 1. What's NeoBox?
